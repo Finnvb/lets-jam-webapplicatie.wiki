@@ -4,6 +4,9 @@ In de ontwerpfase heb ik een aantal wireframes gemaakt met pen en papier. Vervol
 <img src="https://user-images.githubusercontent.com/26089533/212079490-10c1864a-df63-41da-b192-aa58ccc51400.jpg" width="500px">
 
 ## Figma ontwerp
+
+[Link](https://www.figma.com/file/tfJRLxQpQentVeKCePulVL/Sprint-18?node-id=15%3A22&t=RhGyy5pVWeQcxCj7-0) naar Figma file
+
 ### Landingspage
 <img src="https://user-images.githubusercontent.com/26089533/212081136-80a8c38e-8cb4-443b-b948-cba9b0050b8b.png" width="500px">
 
