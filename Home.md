@@ -1,6 +1,6 @@
 Welkom bij de wiki van Cocktail Recipes!🍸 
 
-* [🔄 Development Life Cycle](https://github.com/Finnvb/proof-of-concept/wiki/%F0%9F%94%84-Development-Life-Cycle)
+* [🔄 Development Life Cycle](https://github.com/Finnvb/lets-jam-webapplicatie/wiki/%F0%9F%94%84-Development-Life-Cycle)
 
 
 
