@@ -4,6 +4,9 @@ In de ontwerpfase heb ik een aantal wireframes gemaakt met pen en papier. Vervol
 
 ![20230112_142831](https://user-images.githubusercontent.com/26089533/212079490-10c1864a-df63-41da-b192-aa58ccc51400.jpg)
 
-## Figma ontwerp
+## Figma prototype
 
-![afbeelding](https://user-images.githubusercontent.com/26089533/212080244-8fcfe9a3-7432-430d-aa40-779358071966.png)
+![afbeelding](https://user-images.githubusercontent.com/26089533/212080799-a9cd6c50-41be-417b-8d37-f623dd6bd514.png)
+
+
+
