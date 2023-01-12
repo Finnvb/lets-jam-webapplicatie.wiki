@@ -12,7 +12,7 @@ De API die ik hiervoor ga gebruiken is [TheCocktailDB](https://www.thecocktaildb
 ## Definitions of Done
 
 * Website moet responsive zijn
-* Website moet toegangelijk zijn
+* Website moet toegankelijk zijn
 * Website moet getest zijn
 
 
