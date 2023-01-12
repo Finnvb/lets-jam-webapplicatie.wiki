@@ -8,5 +8,6 @@ In de ontwerpfase heb ik een aantal wireframes gemaakt met pen en papier. Vervol
 
 ![afbeelding](https://user-images.githubusercontent.com/26089533/212080799-a9cd6c50-41be-417b-8d37-f623dd6bd514.png)
 
+![afbeelding](https://user-images.githubusercontent.com/26089533/212080959-62d5fb4a-a269-4069-b961-9e90b3207374.png)
 
 
