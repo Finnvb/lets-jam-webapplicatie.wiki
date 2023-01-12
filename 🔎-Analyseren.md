@@ -8,3 +8,11 @@ In deze sprint ga je alles wat je dit semester hebt geleerd inzetten om een pass
 Om tot ideeën te komen wat voor soort webapplicatie ik wilde gaan bouwen heb ik gekeken naar de [top 50 populairste API's](https://rapidapi.com/blog/most-popular-api/) die je kunt gebruiken. Zo ben ik tot een aantal ideeën gekomen voor een webapplicatie. Uiteindelijk heb ik besloten om een website te bouwen waarmee je cocktails kunt opzoeken en van de cocktails de ingrediënten en bereidingswijze kunt lezen. Nu weet je hoe je zelf een cocktail thuis kan maken. Verder kun je ook een account aanmaken, met een account kun je cocktails in je favorieten zetten zodat je ze later weer terug kunt vinden.
 
 De API die ik hiervoor ga gebruiken is [TheCocktailDB](https://www.thecocktaildb.com/api.php). Deze API heeft een aantal methods die je kunt gebruiken voor het filteren van cocktails op naam, id of eerste letter. Aan de hand van deze methods heb ik een aantal [User Stories](https://github.com/Finnvb/lets-jam-webapplicatie/issues) bepaald.
+
+## Definitions of Done
+
+* Website moet responsive zijn
+* Website moet toegangelijk zijn
+* Website moet getest zijn
+
+
