@@ -1,6 +1,9 @@
 In de ontwerpfase heb ik een aantal wireframes gemaakt met pen en papier. Vervolgens heb ik deze schetsen in Figma ontworpen. Ik maak gebruik van `Montserrat` als font.
 
 ## pen en papier schetsen
+
+Wireflow
+
 <img src="https://user-images.githubusercontent.com/26089533/212079490-10c1864a-df63-41da-b192-aa58ccc51400.jpg" width="500px">
 
 ## Figma ontwerp
