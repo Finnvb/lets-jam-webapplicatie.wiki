@@ -28,7 +28,7 @@ Wireflow
 Feedback die ik heb gekregen bij de design reviews:
 
 * Optie om te filteren op categorie
-* Bovenin de homepage alle search opties weergeven
+* Bovenin de homepage alle search opties weergeven 
 * Zorg ervoor dat het design consistent is over de pagina (border-radius van componenten hetzelfde)
 * Loading state toevoegen zodra je op random cocktail klikt
 * Logo veranderen
