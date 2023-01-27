@@ -63,3 +63,10 @@ Ik heb een arrow function genaamd randomize waarmee ik de data fetch voor het op
 ```
 
 Ik heb een component genaamd Section. Deze component heeft als prop titel met de waarde 'random drink'. Zodra je op de button klikt wordt de randomize function aangeroepen en worden de waardes van idDrink, strDrink en strDrinkThumb veranderd.
+
+## ChatGPT
+
+Omdat ik vond dat er een inleidende tekts miste op de website heb ik gebruik gemaakt van ChatGPT. ChatGPT heeft voor mij een paragraaf geschreven over cocktails. ChatGPT is de grootste ontwikkeling op dit moment omtrent AI technologie. Met ChatGPT kun je zoektermen invullen zoals: een heerlijke kookrecept met aardappelen, hoe animeer ik een SVG of schrijf een paragraaf over cocktails. Het resultaat hiervan heb ik gekopieerd en gebruikt in mijn project.
+
+![afbeelding](https://user-images.githubusercontent.com/26089533/215153844-d99af214-c130-4ec9-8f99-bbc9fdd39a93.png)
+ 
