@@ -22,3 +22,12 @@ Wireflow
 ### Login
 <img src="https://user-images.githubusercontent.com/26089533/212081294-1baf8b72-7d09-437c-aeaa-d2079d1c14ad.png" width="500px">
 
+
+## Feedback
+
+Feedback die ik heb gekregen bij de design reviews:
+- * Optie om te filteren op categorie
+- * Bovenin de homepage alle search opties weergeven
+- * Loading state toevoegen zodra je op random cocktail klikt
+- * Logo veranderen
+- * Zorg ervoor dat het design consistent is over de pagina (border-radius van componenten hetzelfde)
