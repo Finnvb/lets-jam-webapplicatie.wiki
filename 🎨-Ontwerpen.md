@@ -31,3 +31,5 @@ Feedback die ik heb gekregen bij de design reviews:
 - * Loading state toevoegen zodra je op random cocktail klikt
 - * Logo veranderen
 - * Zorg ervoor dat het design consistent is over de pagina (border-radius van componenten hetzelfde)
+
+* 
