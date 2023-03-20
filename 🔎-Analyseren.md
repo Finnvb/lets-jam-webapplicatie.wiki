@@ -1,4 +1,4 @@
-## Opdrachtsomschrijving
+## Opdrachtomschrijving
 
 Ontwerp en ontwikkel een complexe, gebruiksvriendelijke en interactieve webapplicatie op basis van een bestaande api of een zelf in te richten headless CMS
 In deze sprint ga je alles wat je dit semester hebt geleerd inzetten om een passende oplossing voor een case te realiseren. Het resultaat is een web applicatie op basis van data uit een bestaande API of een zelf in te richten API. Je maakt hierbij doelbewust keuzes voor het framework, de tooling en de workflow die je inzet.
